@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CertifyX | Certificate System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- ADMIN LOGIN MODAL -->
+<div id="loginModal" class="login-modal">
+  <div class="login-box">
+    <h2>Admin Login</h2>
+    <input id="adminUser" placeholder="Username">
+    <input id="adminPass" type="password" placeholder="Password">
+    <button onclick="adminLogin()">Login</button>
+    <p id="loginMsg"></p>
+  </div>
+</div>
+
+<div class="menu">
+  <span onclick="showSection('home')">Home</span>
+  <span onclick="checkAdmin()">Admin</span>
+  <span onclick="showSection('verify')">Verify</span>
+  <span onclick="showSection('about')">About</span>
+</div>
+
+<!-- HOME -->
+<section id="home" class="section active hero">
+  <h1>Certificate Management System</h1>
+  <p>Professional • Secure • Reliable</p>
+
+  <div class="stats">
+    <div class="stat-card">
+      <h2 id="total">0</h2>
+      <span>Certificates Issued</span>
+    </div>
+    <div class="stat-card">
+      <h2>100%</h2>
+      <span>Verification Accuracy</span>
+    </div>
+  </div>
+</section>
+
+<!-- CREATE -->
+<section id="create" class="section card-section">
+  <h2>Create Certificate</h2>
+  <input id="name" placeholder="Student Name">
+  <input id="course" placeholder="Course Name">
+  <button onclick="createCertificate()">Generate Certificate</button>
+  <p id="createMsg"></p>
+</section>
+
+<!-- VERIFY -->
+<section id="verify" class="section card-section">
+  <h2>Verify Certificate</h2>
+  <input id="verifyId" placeholder="Certificate ID">
+  <button onclick="verifyCertificate()">Verify</button>
+  <p id="verifyMsg"></p>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section about">
+  <h2>About SantoX</h2>
+  <p>
+   SantoX is a modern certificate generation and verification
+    platform built for organizations and institutions.
+  </p>
+  <b>Developed by Santhoshkumar</b>
+</section>
+
+<footer>© 2026 SantoX | Developed by Santhoshkumar</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
